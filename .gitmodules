@@ -1,0 +1,9 @@
+[submodule "library-book-service"]
+	path = library-book-service
+	url = https://github.com/tharakaug/library-book-service.git
+[submodule "library-review-service"]
+	path = library-review-service
+	url = https://github.com/tharakaug/library-review-service.git
+[submodule "library-file-service"]
+	path = library-file-service
+	url = https://github.com/tharakaug/library-file-service.git
